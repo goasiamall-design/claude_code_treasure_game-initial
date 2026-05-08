@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\0\\\\tmp_Claude_project\\\\claude_code_treasure_game-initial\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p \"D:/0/tmp_Claude_project/claude_code_treasure_game-initial/public\")",
+      "Bash(cp \"D:/0/tmp_Claude_project/claude_code_treasure_game-initial/node_modules/sql.js/dist/sql-wasm.wasm\" \"D:/0/tmp_Claude_project/claude_code_treasure_game-initial/public/sql-wasm.wasm\")",
+      "Bash(mkdir -p \"D:/0/tmp_Claude_project/claude_code_treasure_game-initial/src/db\")",
+      "PowerShell(Get-NetTCPConnection *)",
+      "Bash(python3 -c \"import json,sys; p=json.load\\(sys.stdin\\); print\\('main:', p.get\\('main'\\)\\); print\\('browser:', p.get\\('browser'\\)\\); print\\('module:', p.get\\('module'\\)\\); print\\('exports:', json.dumps\\(p.get\\('exports', {}\\), indent=2\\)\\)\")",
+      "Bash(vercel *)",
+      "Bash(gh auth *)",
+      "Bash(git *)",
+      "Bash(winget install *)",
+      "Bash(gh *)",
+      "PowerShell(gh *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" ssh-key add \"$env:USERPROFILE\\\\.ssh\\\\id_ed25519.pub\" --title \"My Windows PC\" --type authentication)",
+      "PowerShell(ssh-keyscan *)",
+      "PowerShell(Get-Content *)",
+      "Bash(ssh-keyscan github.com)",
+      "Read(//c/Users/user/.ssh/**)",
+      "PowerShell(ssh -T git@github.com 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" --version; & \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status 2>&1)"
+    ]
+  }
+}

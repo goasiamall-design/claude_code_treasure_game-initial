@@ -1,0 +1,20 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Interactive Treasure Box Game</title>
+    </head>
+
+    <body>
+      <div id="root"></div>
+      <!-- sql.js loaded as UMD global — importing it through Vite's module
+           system fails because Vite's CJS→ESM transform chokes on the ~900 KB
+           browser build. Loading it as a plain script sets window.initSqlJs
+           and bypasses the bundler entirely. -->
+      <script src="/sql.js"></script>
+      <script type="module" src="/src/main.tsx"></script>
+    </body>
+  </html>
+  
